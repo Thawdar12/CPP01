@@ -34,5 +34,4 @@ class HumanB
         void setWeapon(Weapon& weapon);
 };
 
-
 #endif
